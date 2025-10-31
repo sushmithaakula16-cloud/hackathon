@@ -1,0 +1,78 @@
+<html></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agri Fintech for Farmers</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f6f9f7; }
+    .navbar { background-color: #278250; color: #fff; display: flex; justify-content: space-between; align-items: center; padding: 16px; }
+    .btn { background: #37b34a; color: #fff; border: none; padding: 8px 16px; border-radius: 4px; cursor: pointer; }
+    .hero { text-align: center; padding: 48px 20px; background: #e3f7da; }
+    .features { display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; padding: 36px 10px; }
+    .feature-card { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); width: 270px; }
+    .contact-section { background: #fff; padding: 24px; text-align: center; }
+    footer { background: #278250; color: #fff; text-align: center; padding: 18px; }
+    @media (max-width: 600px) { .features { flex-direction: column; gap: 12px; } }
+  </style>
+</head>
+<body>
+  <div class="navbar">
+    <div>Agri Fintech</div>
+    <button class="btn">Sign In</button>
+  </div>
+  
+  <div class="hero">
+    <h1>Empowering Farmers with Digital Finance</h1>
+    <p>Access affordable loans, insurance, and digital payments tailored to your farm cycles. Multilingual & Mobile-friendly.</p>
+    <button class="btn">Get Started</button>
+  </div>
+  
+  <section class="features">
+    <div class="feature-card">
+      <h3>Microfinance Tools</h3>
+      <p>Seasonal loans & payment plans designed for farming and harvesting cycles.</p>
+    </div>
+    <div class="feature-card">
+      <h3>Smart Credit Scores</h3>
+      <p>Credit assessment using farm yields, satellite data, and transactions.</p>
+    </div>
+    <div class="feature-card">
+      <h3>Insurance Products</h3>
+      <p>Get weather-indexed or yield-based insurance to protect your crops from climate risk.</p>
+    </div>
+    <div class="feature-card">
+      <h3>Digital Wallet</h3>
+      <p>Make secure payments for seeds, fertilizers, and labor directly through the platform.</p>
+    </div>
+    <div class="feature-card">
+      <h3>Tutorials & Support</h3>
+      <p>Visual guides, voice assistance, and help desk for easy onboarding.</p>
+    </div>
+  </section>
+  
+  <div class="contact-section">
+    <h2>Contact Us</h2>
+    <p>Reach out for support or partnership: <a href="mailto:info@agrifintech.com">info@agrifintech.com</a></p>
+    <form>
+      <input type="text" placeholder="Your Name" required style="padding:6px; margin:4px;">
+      <input type="email" placeholder="Email Address" required style="padding:6px; margin:4px;">
+      <textarea placeholder="Your Message" required style="padding:6px; margin:4px;"></textarea>
+      <br>
+      <button class="btn" type="submit">Send</button>
+    </form>
+  </div>
+
+  <footer>
+    &copy; 2025 Agri Fintech Platform. All rights reserved.
+  </footer>
+
+  <script>
+    // Simple callout: Replace with actual authentication & feature logic
+    document.querySelector('.btn').onclick = function() {
+      alert('Welcome to the Agri Fintech Platform!');
+    };
+  </script>
+</body>
+</html>
